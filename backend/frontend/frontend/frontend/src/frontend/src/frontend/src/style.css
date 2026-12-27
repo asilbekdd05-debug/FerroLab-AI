@@ -1,0 +1,154 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #0b1120;
+  color: #e5edf8;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  max-width: 1000px;
+  margin: auto;
+  padding: 25px;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 0;
+  border-bottom: 1px solid #263449;
+}
+
+.logo {
+  color: #50e3c2;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.status, .eyebrow {
+  color: #50e3c2;
+  font-size: 12px;
+  letter-spacing: 2px;
+}
+
+.hero {
+  padding: 65px 0 35px;
+}
+
+.hero h1 {
+  font-size: clamp(38px, 7vw, 65px);
+  line-height: 1.1;
+}
+
+.hero h1 span {
+  color: #50e3c2;
+}
+
+.hero p {
+  color: #9baec5;
+  line-height: 1.7;
+}
+
+.panel, .notice {
+  background: #141f32;
+  border: 1px solid #293a50;
+  border-radius: 16px;
+  padding: 25px;
+  margin-bottom: 25px;
+}
+
+.panel h2 {
+  margin-top: 0;
+}
+
+label {
+  display: block;
+  color: #9baec5;
+  margin: 15px 0 8px;
+}
+
+input {
+  width: 100%;
+  padding: 12px;
+  background: #0b1424;
+  border: 1px solid #34465d;
+  border-radius: 8px;
+  color: white;
+  font-size: 16px;
+}
+
+.elements {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.element input {
+  text-align: center;
+}
+
+.total {
+  display: flex;
+  justify-content: space-between;
+  padding: 22px 0;
+  border-top: 1px solid #34465d;
+  margin-top: 25px;
+}
+
+.total strong {
+  color: #50e3c2;
+  font-size: 22px;
+}
+
+button {
+  width: 100%;
+  padding: 16px;
+  background: #50e3c2;
+  color: #07131c;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+button:disabled {
+  opacity: 0.4;
+}
+
+.notice {
+  border-left: 3px solid #50e3c2;
+}
+
+.notice p, footer {
+  color: #9baec5;
+  line-height: 1.7;
+}
+
+.message {
+  overflow-wrap: anywhere;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  font-size: 11px;
+}
+
+@media (max-width: 600px) {
+  .elements {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .container {
+    padding: 16px;
+  }
+
+  .hero {
+    padding-top: 40px;
+  }
+}
